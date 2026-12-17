@@ -1,7 +1,7 @@
-kouder haythem : A,E
+Kouider Araibi Heythem : A,E
 
-chaoui abderrahmene : B
+Chaoui Abderrahmene : B
 
-maikhlouf abdelgafor : C
+Makhlouf Abdelghafour : C
 
-khlif rayen : D
+Khlif Rayen : D
